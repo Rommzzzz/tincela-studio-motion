@@ -1,0 +1,25 @@
+{
+  "version": "152.0.7977.30",
+  "plateforme": "linux-x64",
+  "fichier": "chrome-headless-shell-linux64.zip",
+  "sha256": "1b150320178ecabe39726bcf3198ebb896ba2b7a07d870db1710914c42d55221",
+  "source": "https://storage.googleapis.com/chrome-for-testing-public/152.0.7977.30/linux64/chrome-headless-shell-linux64.zip",
+  "licence": "chrome-headless-shell-linux64/LICENSE.headless_shell (dans l'archive)",
+  "parties": [
+    {
+      "nom": "partie-01.bin",
+      "octets": 47185920,
+      "sha256": "df4c42595f83b4c246ae2d97ea6c2ec79d5d50e40560d59444ecaa40589a3ef4"
+    },
+    {
+      "nom": "partie-02.bin",
+      "octets": 47185920,
+      "sha256": "75e64639192f2a89a3f053485f60e5556deb185a9896d491cbf912526ecc4c42"
+    },
+    {
+      "nom": "partie-03.bin",
+      "octets": 25016556,
+      "sha256": "f642bcd2113cf3d45330d66de25959eb6cedec4736114299ae3b18a24119f96c"
+    }
+  ]
+}

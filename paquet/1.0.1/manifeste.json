@@ -1,0 +1,18 @@
+{
+  "version": "1.0.1",
+  "sha256": "cd9e1c8ef823dabee1ed9c649ea9b0e505cb0172fbab7c70d245396914c00c38",
+  "iv": "oaHg/hPU4jZ/BhC2",
+  "tag": "zQkTzCHymxQfSXmxrxaM+w==",
+  "parties": [
+    {
+      "nom": "partie-01.bin",
+      "octets": 47185920,
+      "sha256": "4db53d43ceebcd5bbd3217d86ccaa414a0701db8d9f306776a2e0e61ec1d6bab"
+    },
+    {
+      "nom": "partie-02.bin",
+      "octets": 45146341,
+      "sha256": "1ff6bfa2e1cfb516b8a3b79839c534cdbd08ecdf49420d3d2d9c8b7a705cea9f"
+    }
+  ]
+}
